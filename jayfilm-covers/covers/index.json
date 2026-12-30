@@ -1,18 +1,22 @@
 {
- "covers": [
-  "chernobyl-2019",
-  "ek-tha-tiger-2012",
-  "esref-ruya-2025",
-  "how-to-train-your-dragon-2-2014",
-  "how-to-train-your-dragon-2010",
-  "how-to-train-your-dragon-the-hidden-world-2019",
-  "inception-2010",
-  "lupin-iii-the-first-2019",
-  "muhtesem-yuzyil-2011",
-  "recep-ivedik-8-2026",
-  "the-dark-knight-2008",
-  "the-shawshank-redemption-1994",
-  "tiger-3-2023",
-  "tiger-zinda-hai-2017"
- ]
+  "covers": [
+    "attack-on-titan-2013",
+    "chernobyl-2019",
+    "ek-tha-tiger-2012",
+    "esref-ruya-2025",
+    "how-to-train-your-dragon-2-2014",
+    "how-to-train-your-dragon-2010",
+    "how-to-train-your-dragon-the-hidden-world-2019",
+    "inception-2010",
+    "interstellar-2014",
+    "lupin-iii-the-first-2019",
+    "muhtesem-yuzyil-2011",
+    "recep-ivedik-8-2026",
+    "sherlock-2010",
+    "the-dark-knight-2008",
+    "the-shawshank-redemption-1994",
+    "the-wire-2002",
+    "tiger-3-2023",
+    "tiger-zinda-hai-2017"
+  ]
 }
